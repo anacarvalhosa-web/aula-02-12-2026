@@ -1,0 +1,20 @@
+Linha 1- Falta async
+A função tem que ser async.
+ Linha 4- Falta await no fetch
+Tem que esperar a resposta: await fetch(url).
+Linha 5- resposta.ok não funciona
+Como não tinha await, a resposta ainda é uma Promessa, e Promessa não tem .ok.
+ Linha 9- Falta await no.json
+Tem que esperar converter: await resposta.json().
+ Linha 9- Falta () no .json
+json é função, sem () você pega a função e não o dado.
+ Linha 9- resposta.json sem await vira Promessa
+Mesmo com (), sem await o post fica como Promessa e não como objeto.
+ Linha 10- Campo errado post.titulo
+A API manda em inglês, o certo é post.title.
+ Linha 10- Texto Titulo sem acento
+O certo seria Título: pra ficar certo em português.
+ Linha 12- catch sem (erro)
+Tem que ser catch (erro) pra conseguir usar o erro.
+ Linha 13- Usa erro.message sem o erro existir
+Como o catch estava vazio, a variável erro não existia e dava erro de novo.
